@@ -37,7 +37,7 @@ setup(
         "oauth2client",
         "Pyforms-Lite",
         "tbapy",
-        "urllib3==1.26.15",
+        "urllib3==2.8.0",
     ],
     # client_secrets.json is private and git-ignored; the uploader reads it from %USERPROFILE%\.frcuploader
     # (setup_uploader.bat puts it there), so it is no longer bundled into the package.
