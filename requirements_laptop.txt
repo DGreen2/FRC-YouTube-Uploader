@@ -6,5 +6,5 @@ Pyforms-Lite
 tbapy
 urllib3==1.26.15
 truststore
-setuptools<81
+setuptools<85
 Pillow>=10.2,<12
