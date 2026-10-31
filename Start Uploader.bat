@@ -7,4 +7,6 @@ rem hidden helper that puts the windows at the positions in ArrangeWindows\Place
 start "" /b powershell -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File ArrangeWindows\Place-Windows.ps1
 start "Thumbnail watcher" ".venv\Scripts\python.exe" -u thumbnail_watcher.py
 ".venv\Scripts\python.exe" -W ignore run_with_truststore.py
+echo.
+echo uploader stopped
 pause
