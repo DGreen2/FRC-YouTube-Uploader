@@ -5,10 +5,14 @@ param([int]$TimeoutSec = 600)
 
 # Title pattern (regex)                			X     		Y		Width	  Height
 $layout = @(
-    @{ Match = '^FRC YouTubeUploader backend'; X =    0; Y =   0; W =  890; H =  870 },
-    @{ Match = '^Thumbnail watcher';           X =    0; Y =  835; W =  890; H =  550 },
-    @{ Match = '^FRC YouTube Uploader - ';     X = 1950; Y =   50; W =  600; H =  600 },
-    @{ Match = 'Uploader Dashboard';           X =  820; Y =    0; W = 1750; H = 1388 }
+    @{ Match = '^FRC YouTubeUploader backend'; X =    0; Y =   0;  W =  910; H =  870 },
+    @{ Match = '^Thumbnail watcher';           X =    0; Y =  835; W =  910; H =  550 },
+   #@{ Match = '^FRC YouTube Uploader - ';     X = 1950; Y =   50; W =  600; H =  600 },
+	@{ Match = '^FRC YouTube Uploader - ';     X =  890; Y =  750; W =  600; H =  640 },
+    @{ Match = 'Uploader Dashboard';           X =  820; Y =    0; W = 1750; H = 1388 },
+	@{ Match = 'ffmpeg match clipper';         X = 1085; Y =    0; W = 1480; H =  770 },
+	@{ Match = 'File Explo';	   	      	   X = 1475; Y =  583; W = 1090; H =  800 }
+
 )
 
 Add-Type -TypeDefinition @"
