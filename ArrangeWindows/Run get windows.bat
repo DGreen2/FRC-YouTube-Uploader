@@ -1,5 +1,5 @@
 @echo off
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%UserProfile%\Coding projects\FRC-YouTube-Uploader\ArrangeWindows\Get-WindowLayout.ps1" -All
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File Get-WindowLayout.ps1 -All
 
 echo.
 
@@ -10,5 +10,5 @@ if /i "%answer%"=="y" goto edit
 exit
 
 :edit
-start "" "C:\Program Files\Notepad++\notepad++.exe" "%UserProfile%\Coding projects\FRC-YouTube-Uploader\ArrangeWindows\Place-Windows.ps1"
+start "" "C:\Program Files\Notepad++\notepad++.exe" Place-Windows.ps1
 pause
